@@ -24,7 +24,7 @@ PolymorphicAds 広告主様向け管理画面へのアカウント登録が必�
 
 ##### PolymorphicAds Analytics Android SDKの組み込み
 
-* [build.gradle 設定方法（TODO）]()
+* [build.gradle 設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 ***
 
