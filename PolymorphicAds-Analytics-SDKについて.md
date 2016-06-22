@@ -31,8 +31,8 @@ PolymorphicAds 広告主様向け管理画面へのアカウント登録が必�
 
 **実装手順**
 
-* [広告効果測定の基本（TODO）]()
-* [実装例（TODO）]()
+* [広告効果測定の基本](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android/wiki/%E5%BA%83%E5%91%8A%E5%8A%B9%E6%9E%9C%E6%B8%AC%E5%AE%9A%E3%81%AE%E5%9F%BA%E6%9C%AC)
+* [実装例](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android/wiki/%E5%AE%9F%E8%A3%85%E4%BE%8B)
 
 ***
 
