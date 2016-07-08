@@ -27,7 +27,7 @@ dependencies {
     // 省略
 
     // Google Mobile Ads利用
-    compile 'com.google.android.gms:play-services-ads:9.0.0'
+    compile 'com.google.android.gms:play-services-ads:9.2.0'
 }
 
 ```
