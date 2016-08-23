@@ -4,6 +4,7 @@
 
 ##### 組込方法
 * [build.gradle 設定方法](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android/wiki/build.gradle-%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+* [ログ出力モード設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android/wiki/%E3%83%AD%E3%82%B0%E5%87%BA%E5%8A%9B%E3%83%A2%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A)
 
 ##### 実装について
 * [パーミッション設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-android/wiki/%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E3%83%91%E3%83%BC%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A)
