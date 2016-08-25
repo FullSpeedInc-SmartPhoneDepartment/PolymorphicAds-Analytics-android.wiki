@@ -18,6 +18,7 @@ dependencies {
     compile 'jp.co.fs.sp:polymorphicads-analytics-sdk:1.0.0'
 }
 ```
+※'jp.co.fs.sp:polymorphicads-analytics-sdk:1.0.0' ここのバージョン番号を対応するものに変更してください
 
 #### 依存ライブラリの導入
 本SDKは広告SDKであるため、下記のライブラリを`dependencies`に追加してください。
