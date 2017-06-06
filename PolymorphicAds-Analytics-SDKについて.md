@@ -48,7 +48,7 @@ PolymorphicAds 広告主様向け管理画面へのアカウント登録が必�
 ****
 
 ##### プライバシーポリシーについて
-<a href="http://www.fullspeed.co.jp/privacy/" target="_blank">プライバシーポリシー</a>
+<a href="https://www.calmbold.co.jp/outline.html" target="_blank">プライバシーポリシー</a>
 
 ##### オプトアウトについて
 <a href="https://www.polymorphicads.jp/privacy.html" target="_blank">オプトアウトページ</a>
